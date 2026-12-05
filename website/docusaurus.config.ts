@@ -150,7 +150,7 @@ const config: Config = {
           exclude: ["**/i18n/**", "**/assets/**"],
           sidebarPath: "./sidebars.ts",
           path: "./docs/",
-          editUrl: "https://github.com/ever-co/ever-teams-docs/tree/master/website/",
+          editUrl: "https://github.com/ever-co/teams-docs/tree/master/website/",
         },
         blog: false,
         theme: {
