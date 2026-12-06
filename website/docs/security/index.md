@@ -74,4 +74,4 @@ If you discover a security vulnerability, **do NOT create a public GitHub issue*
 
 ## Disclaimer
 
-Ever Teams Platform is provided **AS IS** without any warranty. While we follow good security practices, 100% security cannot be guaranteed in any software. Use at your own risk. See [LICENSES.md](https://github.com/ever-co/ever-teams/blob/master/LICENSES.md) for details.
+Ever Teams Platform is provided **AS IS** without any warranty. While we follow good security practices, 100% security cannot be guaranteed in any software. Use at your own risk. See [LICENSES.md](https://github.com/ever-co/teams/blob/master/LICENSES.md) for details.

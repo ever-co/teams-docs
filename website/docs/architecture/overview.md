@@ -57,7 +57,7 @@ Ever Teams is a modern, full-stack, cross-platform application built with indust
 
 ### Backend (Ever Gauzy API)
 
-Ever Teams relies on the [Ever Gauzy](https://github.com/ever-co/ever-gauzy) platform for its backend:
+Ever Teams relies on the [Ever Gauzy](https://github.com/ever-co/gauzy) platform for its backend:
 
 | Technology                                   | Usage                        |
 | -------------------------------------------- | ---------------------------- |

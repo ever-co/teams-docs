@@ -16,11 +16,11 @@ Ever Teams supports one-click deployment to several cloud platforms.
 
 ### One-Click Deploy
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fever-co%2Fever-teams&project-name=ever-teams&repository-name=ever-teams&output-directory=.next&build-command=yarn%20build&install-command=yarn%20install%20--frozen-lockfile&root-directory=apps%2Fweb)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fever-co%2Fteams&project-name=ever-teams&repository-name=ever-teams&output-directory=.next&build-command=yarn%20build&install-command=yarn%20install%20--frozen-lockfile&root-directory=apps%2Fweb)
 
 ### Manual Setup
 
-1. Fork the [Ever Teams repository](https://github.com/ever-co/ever-teams)
+1. Fork the [Ever Teams repository](https://github.com/ever-co/teams)
 2. Create a new project in [Vercel Dashboard](https://vercel.com/dashboard)
 3. Import your fork
 4. Set the **Root Directory** to `apps/web`
@@ -40,7 +40,7 @@ Ever Teams supports one-click deployment to several cloud platforms.
 
 Deploy to DigitalOcean's App Platform or a Droplet.
 
-See the [Wiki guide](https://github.com/ever-co/ever-teams/wiki/Deploy-to-DigitalOcean) for detailed instructions.
+See the [Wiki guide](https://github.com/ever-co/teams/wiki/Deploy-to-DigitalOcean) for detailed instructions.
 
 ### CI/CD Workflows
 
@@ -53,7 +53,7 @@ See the [Wiki guide](https://github.com/ever-co/ever-teams/wiki/Deploy-to-Digita
 
 ## Render
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ever-co/ever-teams)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ever-co/teams)
 
 Render uses the `render.yaml` blueprint for configuration:
 
@@ -74,7 +74,7 @@ Railway provides:
 
 ## Fly.io
 
-[![Deploy to Fly](https://ever.team/fly.png)](https://github.com/ever-co/ever-teams/wiki/Deploy-to-Fly)
+[![Deploy to Fly](https://ever.team/fly.png)](https://github.com/ever-co/teams/wiki/Deploy-to-Fly)
 
 Uses `fly.toml` for configuration:
 
@@ -99,7 +99,7 @@ app = "ever-teams"
 
 ## Netlify
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ever-co/ever-teams)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ever-co/teams)
 
 ## Heroku
 

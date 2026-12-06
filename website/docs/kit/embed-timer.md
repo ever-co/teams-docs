@@ -91,7 +91,7 @@ The element does not know when your page changes its signed-in user. If the pers
 `exchangeEmbedToken` sets no time limit of its own. Give it a `fetch` that stops waiting, for example with `AbortSignal.timeout(10_000)`, so a slow API does not hold your own request open.
 :::
 
-The entry `@ever-teams/api/server` runs on a server only (Node 20 or later, or another runtime with `fetch` and no `document`). The [`@ever-teams/api` README](https://github.com/ever-co/ever-teams/tree/develop/packages/api#sign-people-in-from-your-server) has complete route handlers for Next.js and Express.
+The entry `@ever-teams/api/server` runs on a server only (Node 20 or later, or another runtime with `fetch` and no `document`). The [`@ever-teams/api` README](https://github.com/ever-co/teams/tree/develop/packages/api#sign-people-in-from-your-server) has complete route handlers for Next.js and Express.
 
 ### 2. Sign in with Ever Teams
 
@@ -191,16 +191,16 @@ ever-teams-timer {
 - **Svelte**: no setting needed; load the package in `onMount`.
 - **Server rendering**: load the package in the browser only, since the element extends `HTMLElement`.
 
-The repository has runnable examples for plain HTML, Vue, Svelte and Angular in [`packages/toolkit/embed/examples`](https://github.com/ever-co/ever-teams/tree/develop/packages/toolkit/embed/examples), and the package ships its TypeScript types.
+The repository has runnable examples for plain HTML, Vue, Svelte and Angular in [`packages/toolkit/embed/examples`](https://github.com/ever-co/teams/tree/develop/packages/toolkit/embed/examples), and the package ships its TypeScript types.
 
 ## In a React app
 
-A React app uses the kit directly instead of the element. [`@ever-teams/atoms`](https://github.com/ever-co/ever-teams/tree/develop/packages/toolkit/atoms) gives the same timer and sign-in as components, and takes the token of your server through `config.getToken`.
+A React app uses the kit directly instead of the element. [`@ever-teams/atoms`](https://github.com/ever-co/teams/tree/develop/packages/toolkit/atoms) gives the same timer and sign-in as components, and takes the token of your server through `config.getToken`.
 
 ## Related
 
 - [Ever Teams Kit overview](./index.mdx)
 - [Time tracking](../features/time-tracking.md)
 - [Authentication](../features/authentication.md)
-- [`@ever-teams/embed` README](https://github.com/ever-co/ever-teams/tree/develop/packages/toolkit/embed)
-- [`@ever-teams/api` README](https://github.com/ever-co/ever-teams/tree/develop/packages/api)
+- [`@ever-teams/embed` README](https://github.com/ever-co/teams/tree/develop/packages/toolkit/embed)
+- [`@ever-teams/api` README](https://github.com/ever-co/teams/tree/develop/packages/api)

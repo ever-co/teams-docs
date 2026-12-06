@@ -13,7 +13,7 @@ This guide covers everything you need to contribute to Ever Teams — code conve
 
 ### Getting Started
 
-1. **Fork** the [Ever Teams repository](https://github.com/ever-co/ever-teams)
+1. **Fork** the [Ever Teams repository](https://github.com/ever-co/teams)
 2. **Clone** your fork locally
 3. **Create a branch** from `develop`: `git checkout -b feature/my-feature develop`
 4. **Make changes** and commit with [Conventional Commits](https://www.conventionalcommits.org/)

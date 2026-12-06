@@ -176,7 +176,7 @@ No, Ever Teams requires access to the Ever Gauzy API for all data operations. Yo
 
 ### Is Ever Teams free to use?
 
-Yes, the **Community Edition** is free and open-source under AGPL-3.0. Enterprise and Small Business licenses are also available for commercial use. See [LICENSES.md](https://github.com/ever-co/ever-teams/blob/master/LICENSES.md).
+Yes, the **Community Edition** is free and open-source under AGPL-3.0. Enterprise and Small Business licenses are also available for commercial use. See [LICENSES.md](https://github.com/ever-co/teams/blob/master/LICENSES.md).
 
 ### How do I contribute translations?
 
@@ -195,5 +195,5 @@ Yes! Ever Teams supports full white-labeling through environment variables. Cust
 - 📧 **Email**: [gauzy@ever.co](mailto:gauzy@ever.co)
 - 💬 **Discord**: [Join our Discord](https://discord.gg/hKQfn4j)
 - 💬 **Slack**: [Join Gauzy Slack](https://join.slack.com/t/gauzy)
-- 🐛 **GitHub Issues**: [File an issue](https://github.com/ever-co/ever-teams/issues)
+- 🐛 **GitHub Issues**: [File an issue](https://github.com/ever-co/teams/issues)
 - 📝 **Feature Requests**: [Request a feature](https://github.com/ever-co/feature-requests/issues)
