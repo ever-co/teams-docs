@@ -159,7 +159,7 @@ See [Authentication](../features/authentication) and [Forgot Password](../featur
 
 For the full Ever Gauzy API documentation (the backend), please refer to:
 
-- [Ever Gauzy API Repository](https://github.com/ever-co/ever-gauzy/tree/develop/apps/api)
+- [Ever Gauzy API Repository](https://github.com/ever-co/gauzy/tree/develop/apps/api)
 - [Swagger/OpenAPI Documentation](https://api.ever.team/swg) (if available)
 
 ## Request Format

@@ -7,7 +7,7 @@ description: Authentication methods, flows, and implementation details for Ever 
 
 # Authentication
 
-Ever Teams supports multiple authentication methods, all powered by the [Ever Gauzy API](https://github.com/ever-co/ever-gauzy) backend. This page covers the available auth flows, their implementation, and how they work together.
+Ever Teams supports multiple authentication methods, all powered by the [Ever Gauzy API](https://github.com/ever-co/gauzy) backend. This page covers the available auth flows, their implementation, and how they work together.
 
 ## Authentication Methods
 

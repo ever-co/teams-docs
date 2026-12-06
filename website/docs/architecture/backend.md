@@ -8,7 +8,7 @@ description: How Ever Teams integrates with the Ever Gauzy API platform.
 
 # Backend Integration
 
-Ever Teams is a frontend-focused platform that relies on **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** (an open-source Business Management Platform) as its backend. This page explains the integration architecture and how to set up a self-hosted backend.
+Ever Teams is a frontend-focused platform that relies on **[Ever Gauzy](https://github.com/ever-co/gauzy)** (an open-source Business Management Platform) as its backend. This page explains the integration architecture and how to set up a self-hosted backend.
 
 ## What is Ever Gauzy?
 
@@ -41,8 +41,8 @@ The easiest way to run a self-hosted backend is with Docker Compose:
 
 ```bash
 # Clone Ever Teams (includes Docker Compose configs)
-git clone https://github.com/ever-co/ever-teams.git
-cd ever-teams
+git clone https://github.com/ever-co/teams.git
+cd teams
 
 # Start all services (API + infrastructure)
 docker-compose up
@@ -60,12 +60,12 @@ This brings up:
 
 ### Manual Setup
 
-For manual backend setup, refer to the [Ever Gauzy README](https://github.com/ever-co/ever-gauzy/blob/develop/README.md):
+For manual backend setup, refer to the [Ever Gauzy README](https://github.com/ever-co/gauzy/blob/develop/README.md):
 
 ```bash
 # Clone Ever Gauzy
-git clone https://github.com/ever-co/ever-gauzy.git
-cd ever-gauzy
+git clone https://github.com/ever-co/gauzy.git
+cd gauzy
 
 # Install dependencies
 yarn install

@@ -22,8 +22,8 @@ This guide covers how to install and run Ever Teams locally for development or p
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/ever-co/ever-teams.git
-cd ever-teams
+git clone https://github.com/ever-co/teams.git
+cd teams
 ```
 
 ## Install Dependencies

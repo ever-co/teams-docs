@@ -12,7 +12,7 @@ description: Contact channels for Ever Teams support and business inquiries.
 
 | Channel              | Best For                        | Link                                                                    |
 | -------------------- | ------------------------------- | ----------------------------------------------------------------------- |
-| **GitHub Issues**    | Bug reports, technical issues   | [Create an issue](https://github.com/ever-co/ever-teams/issues)         |
+| **GitHub Issues**    | Bug reports, technical issues   | [Create an issue](https://github.com/ever-co/teams/issues)         |
 | **Feature Requests** | New feature ideas               | [Request a feature](https://github.com/ever-co/feature-requests/issues) |
 | **Discord**          | Quick questions, community chat | [Join Discord](https://discord.gg/hKQfn4j)                              |
 | **Slack**            | Community discussion            | [Join Slack](https://join.slack.com/t/gauzy)                            |

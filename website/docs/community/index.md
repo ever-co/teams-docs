@@ -14,10 +14,10 @@ Ever Teams is an open-source project backed by [Ever Co. LTD](https://ever.co) a
 
 ### Contributing
 
-- ⭐ **Star** the [GitHub repo](https://github.com/ever-co/ever-teams) — it helps!
-- 🐛 **Report bugs** via [GitHub Issues](https://github.com/ever-co/ever-teams/issues)
+- ⭐ **Star** the [GitHub repo](https://github.com/ever-co/teams) — it helps!
+- 🐛 **Report bugs** via [GitHub Issues](https://github.com/ever-co/teams/issues)
 - 💡 **Request features** in the [feature requests repo](https://github.com/ever-co/feature-requests/issues)
-- 🔧 **Submit PRs** — see our [Contributing Guide](https://github.com/ever-co/ever-teams/blob/develop/.github/CONTRIBUTING.MD)
+- 🔧 **Submit PRs** — see our [Contributing Guide](https://github.com/ever-co/teams/blob/develop/.github/CONTRIBUTING.MD)
 - 🌍 **Translate** via [Crowdin](https://ever.crowdin.com/ever-teams)
 
 ### Communication Channels
@@ -27,7 +27,7 @@ Ever Teams is an open-source project backed by [Ever Co. LTD](https://ever.co) a
 | **Discord**            | [Join our Discord](https://discord.gg/hKQfn4j)                   |
 | **Slack**              | [Join Gauzy Slack](https://join.slack.com/t/gauzy)               |
 | **Gitter**             | [ever-co/ever-teams](https://gitter.im/ever-co/ever-teams)       |
-| **GitHub Discussions** | [Discussions](https://github.com/ever-co/ever-teams/discussions) |
+| **GitHub Discussions** | [Discussions](https://github.com/ever-co/teams/discussions) |
 
 ### Social Media
 
