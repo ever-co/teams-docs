@@ -33,7 +33,7 @@ Before you begin, make sure you have the following installed:
 ```bash
 # 1. Clone the repository
 git clone https://github.com/ever-co/teams.git
-cd ever-teams
+cd teams
 
 # 2. Install dependencies
 yarn install

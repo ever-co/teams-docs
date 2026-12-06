@@ -42,7 +42,7 @@ The easiest way to run a self-hosted backend is with Docker Compose:
 ```bash
 # Clone Ever Teams (includes Docker Compose configs)
 git clone https://github.com/ever-co/teams.git
-cd ever-teams
+cd teams
 
 # Start all services (API + infrastructure)
 docker-compose up
@@ -65,7 +65,7 @@ For manual backend setup, refer to the [Ever Gauzy README](https://github.com/ev
 ```bash
 # Clone Ever Gauzy
 git clone https://github.com/ever-co/gauzy.git
-cd ever-gauzy
+cd gauzy
 
 # Install dependencies
 yarn install

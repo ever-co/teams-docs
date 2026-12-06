@@ -26,7 +26,7 @@ Ever Teams is an open-source project backed by [Ever Co. LTD](https://ever.co) a
 | ---------------------- | ---------------------------------------------------------------- |
 | **Discord**            | [Join our Discord](https://discord.gg/hKQfn4j)                   |
 | **Slack**              | [Join Gauzy Slack](https://join.slack.com/t/gauzy)               |
-| **Gitter**             | [ever-co/teams](https://gitter.im/ever-co/ever-teams)       |
+| **Gitter**             | [ever-co/ever-teams](https://gitter.im/ever-co/ever-teams)       |
 | **GitHub Discussions** | [Discussions](https://github.com/ever-co/teams/discussions) |
 
 ### Social Media
